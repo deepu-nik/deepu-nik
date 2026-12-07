@@ -14,7 +14,6 @@ I enjoy turning ideas into practical projects, learning how software works, and 
 📍 Pune, India
 
 [![GitHub](https://img.shields.io/badge/GitHub-deepu--nik-181717?style=for-the-badge&logo=github)](https://github.com/deepu-nik)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 
 </div>
 
