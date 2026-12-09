@@ -7,13 +7,13 @@
 
 # Hey, I'm Deepu Sharma 👋
 
-### Computer Science Engineering Student · Aspiring Software Developer
+### Computer Science Engineering Student | Aspiring Software Developer
 
-I enjoy turning ideas into practical projects, learning how software works, and improving through building, testing, and debugging.
+I'm a second-year Computer Science Engineering student based in Pune, India, interested in building useful software and solving practical problems through technology.
 
-📍 Pune, India
+I enjoy learning by building projects, experimenting with new tools, and understanding how things work behind the code.
 
-[![GitHub](https://img.shields.io/badge/GitHub-deepu--nik-181717?style=for-the-badge&logo=github)](https://github.com/deepu-nik)
+[GitHub](https://github.com/deepu-nik) · [LinkedIn](https://linkedin.com/in/itzdeepusharma) · [Email](mailto:eng.deepusharma@gmail.com)
 
 </div>
 
@@ -21,112 +21,107 @@ I enjoy turning ideas into practical projects, learning how software works, and 
 
 ## 👨‍💻 About Me
 
-- 🎓 Second-year Computer Science Engineering student at **D. Y. Patil International University, Pune**.
-- 💻 Interested in **software development, mobile applications, web development, and problem-solving**.
-- 🌱 Strengthening my foundations in **C++ and Data Structures & Algorithms**, while learning **Python and AI/ML fundamentals**.
-- 🧩 I learn by building projects, reading documentation, testing features, and debugging real issues.
-- 🤝 I use AI tools as development and learning aids, while focusing on understanding, validating, and improving the work.
+- 🎓 Pursuing Computer Science Engineering at **D. Y. Patil International University, Pune**.
+- 💻 Interested in software development, web and mobile applications, and problem-solving.
+- 🌱 Strengthening my foundations in **C++, Data Structures & Algorithms, and Python**.
+- 🤖 Exploring AI/ML concepts and their practical applications.
+- 🛠️ Learning through hands-on projects, debugging, testing, and documentation.
+- 🤝 Completed the **Google Student Ambassador Program 2026**.
+- 💡 I use AI tools as development and learning aids, while working to understand, test, and validate the solutions I build.
 
-## 🛠️ Technologies & Tools
+## 💼 Freelance Web Development
 
-**Languages**
+I'm starting my journey as a freelance web developer, helping small businesses and individuals establish their online presence through modern, responsive websites.
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Services I'm exploring:**
+- Business and portfolio websites
+- Website design and development
+- Responsive layouts for mobile and desktop
+- Website updates and improvements
 
-**Frameworks, Platforms & Tools**
+**Interested in working together?**
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Raylib](https://img.shields.io/badge/Raylib-ffffff?style=flat-square&logo=raylib&logoColor=black)
+Have a website idea or need an online presence for your business?
+
+📧 [eng.deepusharma@gmail.com](mailto:eng.deepusharma@gmail.com) · [Connect on LinkedIn](https://linkedin.com/in/itzdeepusharma)
 
 ---
 
-## 🚀 Selected Projects
+## 🧰 Technologies & Tools
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💸 DeepPay</h3>
-      <p>A mobile app prototype for tracking shared expenses, splitting bills, and organising groups.</p>
-      <p><strong>Built with:</strong><br>
-      React Native · Expo · TypeScript · AsyncStorage</p>
-      <p><em>Frontend prototype — uses local mock services and local data. It does not process real payments.</em></p>
-      <a href="https://github.com/deepu-nik/deep-pay">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 WeConnect</h3>
-      <p>A student-first social and communication platform evolving to support both student and general-user communities.</p>
-      <p><strong>Built with:</strong><br>
-      React Native · Expo · Firebase · Cloudinary</p>
-      <p><em>Active development · Pre-beta · Private repository</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🪵 Sharma Woodworks</h3>
-      <p>A live website for a family-run custom furniture workshop, showcasing work and helping customers make enquiries.</p>
-      <p><strong>Built with:</strong><br>
-      Next.js · React · JavaScript · Netlify</p>
-      <a href="https://sharmawoodworks.com">Visit live website →</a> · <a href="https://github.com/deepu-nik/sharma-woodworks">Source code →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 Maze Solver</h3>
-      <p>A desktop maze visualiser demonstrating BFS and DFS traversal, path reconstruction, and algorithm comparison.</p>
-      <p><strong>Built with:</strong><br>
-      C · Raylib · BFS · DFS</p>
-      <a href="https://github.com/deepu-nik/MazeSolver">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 DAA Mini Projects</h3>
-      <p>Two Java Swing applications exploring maximum bipartite matching and two-constraint 0/1 knapsack using dynamic programming.</p>
-      <p><strong>Built with:</strong><br>
-      Java · Swing · Graph Algorithms · Dynamic Programming</p>
-      <a href="https://github.com/deepu-nik/GUI-Application">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌾 ApnaGaon</h3>
-      <p>A community-focused Gram Panchayat platform exploring digital access to village information, notices, updates, and complaint submission.</p>
-      <p><strong>Built with:</strong><br>
-      JavaScript · Firebase · Web Technologies</p>
-      <a href="https://github.com/deepu-nik/ApnaGaon">View repository →</a>
-    </td>
-  </tr>
-</table>
+**Programming Languages**
+
+C · C++ · Python · Java · JavaScript · TypeScript · SQL
+
+**Development & Frameworks**
+
+React Native · Expo · Next.js · Firebase · Raylib
+
+**Tools**
+
+Git · GitHub · VS Code · MySQL
+
+*My experience varies across these technologies; I'm continuously strengthening my fundamentals through coursework and projects.*
+
+---
+
+## 🚀 Featured Projects
+
+### 🪵 [Sharma Woodworks](https://github.com/deepu-nik/sharma-woodworks) · [Live Website](https://sharmawoodworks.com/)
+
+A website developed for my family's custom furniture business, showcasing its work and providing customers with a way to make enquiries.
+
+**Technologies:** Next.js · React · JavaScript · CSS · Netlify
+
+### 💸 [DeepPay](https://github.com/deepu-nik/deep-pay)
+
+A mobile application prototype for tracking shared expenses, splitting bills, and organising groups.
+
+**Technologies:** React Native · Expo · TypeScript · AsyncStorage
+
+*Currently a prototype using local data. It does not process real payments.*
+
+### 🧩 [Maze Solver](https://github.com/deepu-nik/MazeSolver)
+
+A desktop application demonstrating maze generation and solving concepts, with visualisations of Breadth-First Search (BFS) and Depth-First Search (DFS).
+
+**Technologies:** C · Raylib · BFS · DFS · CMake
+
+### 🧠 [DAA Mini Projects](https://github.com/deepu-nik/GUI-Application)
+
+A collection of Java Swing applications exploring algorithmic problem-solving, including maximum bipartite matching and two-constraint 0/1 knapsack using dynamic programming.
+
+**Technologies:** Java · Swing · Graph Algorithms · Dynamic Programming
+
+### 🌾 [ApnaGaon](https://github.com/deepu-nik/ApnaGaon) · [Live Demo](https://deepu-nik.github.io/ApnaGaon/)
+
+A digital Gram Panchayat platform concept for accessing village information, notices, updates, and complaint-related features.
+
+**Technologies:** JavaScript · Firebase · Web Technologies
 
 ---
 
 ## 📚 Currently Learning
 
-- **C++ & DSA** — strengthening problem-solving and algorithmic thinking.
-- **Python** — programming foundations and AI/ML concepts.
-- **Software Development** — writing maintainable code, testing, debugging, and working with Git.
-- **Mobile & Web Development** — improving practical experience through personal projects.
+- **C++ and DSA:** Improving problem-solving skills and understanding core algorithms.
+- **Python:** Strengthening programming fundamentals and exploring AI/ML.
+- **Software Engineering:** Writing maintainable code, testing, debugging, and using Git effectively.
+- **Web & Mobile Development:** Building practical applications and improving development skills.
 
-## 🎯 Current Goals
+## 🎯 Goals
 
-- Build strong computer science and programming fundamentals.
-- Practise DSA consistently and improve problem-solving.
-- Develop and document useful, working projects.
-- Learn from feedback, collaboration, and hands-on experience.
+- Build strong computer science fundamentals.
+- Become more confident with DSA and technical problem-solving.
+- Develop useful projects that solve real problems.
+- Gain practical development experience through internships and collaborative work.
+- Keep learning, experimenting, and improving.
 
 ---
 
 <div align="center">
 
-### Thanks for stopping by! 👋
+**Thanks for visiting my profile! 👋**
 
-*Learning step by step. Building one project at a time.*
+*Learning continuously. Building consistently. Improving with every project.*
 
 </div>
